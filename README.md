@@ -116,7 +116,7 @@ modules: {
       options: {
         providers: [
           {
-            resolve: "@igorppbr/medusa-v2-b2b-credit",
+            resolve: "@igorppbr/medusa-v2-b2b-credit/providers/b2b-credit",
             id: "b2b-credit",
             options: {
               debug: true // Show debug logs helpful to debug when credits are added and decreased

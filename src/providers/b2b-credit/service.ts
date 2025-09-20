@@ -24,11 +24,11 @@ import {
     AbstractPaymentProvider
 } from "@medusajs/framework/utils"
 import { Logger } from "@medusajs/framework/types";
-import authorizePaymentWorkflow from "./workflows/authorize-payment";
-import canProceedWorkflow from "./workflows/can-proceed";
-import capturePaymentWorkflow from "./workflows/capture-payment";
-import getOrderStatusWorkflow from "./workflows/get-order-status";
-import refundPaymentWorkflow from "./workflows/refund-payment";
+import authorizePaymentWorkflow from "../../workflows/authorize-payment";
+import canProceedWorkflow from "../../workflows/can-proceed";
+import capturePaymentWorkflow from "../../workflows/capture-payment";
+import getOrderStatusWorkflow from "../../workflows/get-order-status";
+import refundPaymentWorkflow from "../../workflows/refund-payment";
 
 type InjectedDependencies = {
   logger: Logger
